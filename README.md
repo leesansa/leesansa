@@ -11,13 +11,6 @@
 
 Email - minhyung7009@naver.com &nbsp;·&nbsp; github - [github.com/leesansa](https://github.com/leesansa) &nbsp;·&nbsp; 포트폴리오 - [leesansa.github.io/portfolio_p](https://leesansa.github.io/portfolio_p/)
 
-### 강점
-
-**디자인 감각** — 디자이너로 일한 경험을 살려 화면을 Figma로 직접 설계하고, 쓰기 편한지까지 꼼꼼히 다듬어요<br>
-**끝까지 만들기** — 팀 프로젝트 fridgeO에서 화면부터 서버 · DB · 배포까지 연결해 봤고, MyCar Note는 혼자 기획부터 배포까지 완성했어요<br>
-**믿고 쓸 수 있는 서비스** — MyCar Note에는 자동 테스트와 PR마다 미리 확인하는 환경을 갖춰, 기능을 고쳐도 기존 화면이 깨지지 않게 했어요<br>
-**문제 해결 기록** — 개발하며 부딪힌 문제를 그때그때 원인과 해결 과정까지 문서로 남겨요
-
 <br>
 
 <!-- 두 표를 한 테이블로 합쳐 가로폭을 동일하게 맞춤 (GitHub는 표 width 지정을 무시함) -->
