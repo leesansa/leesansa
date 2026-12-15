@@ -9,7 +9,7 @@
 
 > 디자이너의 눈으로 화면을 만들고, 배포까지 직접 하는 프론트엔드 개발자 황건영입니다.
 
-Email - minhyung7009@naver.com &nbsp;·&nbsp; github - [github.com/leesansa](https://github.com/leesansa) &nbsp;·&nbsp; 포트폴리오 - [leesansa.github.io/portfolio_p](https://leesansa.github.io/portfolio_p/)
+Email - minhyung7009@naver.com &nbsp;·&nbsp; 포트폴리오 - [leesansa.github.io/portfolio_p](https://leesansa.github.io/portfolio_p/)
 
 <br>
 
